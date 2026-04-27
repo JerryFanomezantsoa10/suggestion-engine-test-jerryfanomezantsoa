@@ -40,7 +40,7 @@ public sealed class SuggestionServiceTests
         var choices = new[] { "apple", "banana" };
 
         // Act & Assert
-        Assert.Throws<ArgumentException>(() => 
+        Assert.Throws<ArgumentNullException>(() => 
             _suggestionService.GetSuggestions(null!, choices, 5));
     }
 

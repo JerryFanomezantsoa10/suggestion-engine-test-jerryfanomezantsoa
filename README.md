@@ -17,8 +17,7 @@ SuggestionEngine/
 │   ├── SuggestionEngine.Application/       # Couche application
 │   │   ├── Services/                      # Services applicatifs
 │   │   │   └── SuggestionService.cs       # Service principal
-│   │   └── Dtos/                          # Transfert de données
-│   │       ├── SuggestionRequest.cs       # Requête
+│   │   └── Dto/                          # Transfert de données
 │   │       └── SuggestionResponse.cs      # Réponse
 │   │
 │   └── SuggestionEngine.Infrastructure/    # Couche infrastructure
@@ -51,7 +50,7 @@ SuggestionEngine/
 
 ### Architecture en Couches
 - **Core**: Logique métier pure et interfaces
-- **Application**: Cas d'usage et DTOs
+- **Application**: Cas d'usage et DTO
 - **Infrastructure**: Implémentations techniques
 
 ## Prérequis

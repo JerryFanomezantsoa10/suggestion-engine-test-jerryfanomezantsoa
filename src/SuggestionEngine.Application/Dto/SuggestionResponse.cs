@@ -1,4 +1,4 @@
-namespace SuggestionEngine.Application.Dtos;
+namespace SuggestionEngine.Application.Dto;
 
 /// <summary>
 /// Représente une réponse de suggestions.

@@ -10,6 +10,9 @@ class Program
         var algorithm = new SubstringDifferenceAlgorithm();
         var service = new SuggestionService(algorithm);
 
+        TestGros(service);
+        Console.WriteLine("\n" + new string('-', 50) + "\n");
+
         TestExample1(service);
         TestExample2(service);
         InteractiveSearch(service);
@@ -31,6 +34,31 @@ class Program
         var results = service.GetSuggestions(term, words, count).ToList();
 
         Console.WriteLine("Resultats :");
+        for (int i = 0; i < results.Count; i++)
+        {
+            Console.WriteLine($"  {i + 1}. {results[i]}");
+        }
+
+        Console.WriteLine();
+    }
+
+    static void TestGros(SuggestionService service)
+    {
+        Console.WriteLine("Test Gros - Cas specifique");
+        Console.WriteLine("---------------------------");
+
+        string term = "gros";
+        var words = new[] { "gros", "gras", "graisse", "agressif", "go", "ros", "gro" };
+        int count = 5;
+
+        Console.WriteLine($"Terme : '{term}'");
+        Console.WriteLine($"Mots disponibles : {string.Join(", ", words)}");
+        Console.WriteLine($"Nombre de suggestions : {count}\n");
+
+        var results = service.GetSuggestions(term, words, count).ToList();
+
+        Console.WriteLine("Resultats attendus : gros, gras, graisse, agressif");
+        Console.WriteLine("Resultats obtenus :");
         for (int i = 0; i < results.Count; i++)
         {
             Console.WriteLine($"  {i + 1}. {results[i]}");

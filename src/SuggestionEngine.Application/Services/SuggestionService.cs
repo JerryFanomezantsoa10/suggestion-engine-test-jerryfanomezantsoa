@@ -29,6 +29,14 @@ public sealed class SuggestionService : ISuggestionService
     /// <returns>Une collection de suggestions triées</returns>
     public IEnumerable<string> GetSuggestions(string term, IEnumerable<string> choices, int numberOfSuggestions)
     {
+        ArgumentException.ThrowIfNullOrWhiteSpace(term);
+        ArgumentNullException.ThrowIfNull(choices);
+        
+        if (numberOfSuggestions <= 0)
+        {
+            throw new ArgumentException("numberOfSuggestions must be greater than 0", nameof(numberOfSuggestions));
+        }
+
         string normalizedTerm = term.ToLowerInvariant();
 
         var results = choices
