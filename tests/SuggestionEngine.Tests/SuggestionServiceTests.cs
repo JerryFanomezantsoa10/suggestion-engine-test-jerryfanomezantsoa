@@ -2,7 +2,7 @@ namespace SuggestionEngine.Tests;
 
 using Xunit;
 using SuggestionEngine.Application.Services;
-using SuggestionEngine.Infrastructure.Algorithms;
+using SuggestionEngine.Application.Algorithms;
 
 /// <summary>
 /// Tests pour le service de suggestions.

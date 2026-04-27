@@ -6,8 +6,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SuggestionEngine.Core", "sr
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SuggestionEngine.Application", "src\SuggestionEngine.Application\SuggestionEngine.Application.csproj", "{8G6F9D0B-2C3E-5F7G-9B0C-2D3E4F5G6B7C}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SuggestionEngine.Infrastructure", "src\SuggestionEngine.Infrastructure\SuggestionEngine.Infrastructure.csproj", "{9H7G0E1C-3D4F-6G8H-0C1D-3E4F5G6H7C8D}"
-EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SuggestionEngine.Tests", "tests\SuggestionEngine.Tests\SuggestionEngine.Tests.csproj", "{0I8H1F2D-4E5G-7H9I-1D2E-4F5G6H7I8D9E}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SuggestionEngine.Console", "src\SuggestionEngine.Console\SuggestionEngine.Console.csproj", "{1J9I2G3E-5F6H-8I0J-2E3F-5G6H7I9J0E1F}"

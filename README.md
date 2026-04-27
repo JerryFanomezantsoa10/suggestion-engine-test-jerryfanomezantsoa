@@ -14,13 +14,9 @@ SuggestionEngine/
 │   │       ├── ISuggestionService.cs      # Interface du service
 │   │       └── IAlgorithm.cs              # Interface de l'algorithme
 │   │
-│   ├── SuggestionEngine.Application/       # Couche application
-│   │   ├── Services/                      # Services applicatifs
-│   │   │   └── SuggestionService.cs       # Service principal
-│   │   └── Dto/                          # Transfert de données
-│   │       └── SuggestionResponse.cs      # Réponse
-│   │
-│   └── SuggestionEngine.Infrastructure/    # Couche infrastructure
+│   └── SuggestionEngine.Application/       # Couche application
+│       ├── Services/                      # Services applicatifs
+│       │   └── SuggestionService.cs       # Service principal
 │       └── Algorithms/
 │           └── SubstringDifferenceAlgorithm.cs  # Implémentation
 │
@@ -31,27 +27,6 @@ SuggestionEngine/
 ├── SuggestionEngine.sln                    # Fichier solution
 └── README.md                               # Ce fichier
 ```
-
-## Principes Appliqués
-
-### Clean Code
-- ✅ Noms explicites et significatifs
-- ✅ Fonctions petites et responsabilité unique
-- ✅ Documentation XML complète
-- ✅ Pas de "magic numbers"
-- ✅ Gestion d'erreurs appropriée
-
-### SOLID
-- **S**ingle Responsibility: Chaque classe a une seule raison de changer
-- **O**pen/Closed: Ouvert à l'extension, fermé à la modification
-- **L**iskov Substitution: Les implémentations peuvent remplacer les abstractions
-- **I**nterface Segregation: Interfaces petit et spécialisées
-- **D**ependency Inversion: Dépend des abstractions, pas des concrétions
-
-### Architecture en Couches
-- **Core**: Logique métier pure et interfaces
-- **Application**: Cas d'usage et DTO
-- **Infrastructure**: Implémentations techniques
 
 ## Prérequis
 

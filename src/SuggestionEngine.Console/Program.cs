@@ -1,5 +1,5 @@
 using SuggestionEngine.Application.Services;
-using SuggestionEngine.Infrastructure.Algorithms;
+using SuggestionEngine.Application.Algorithms;
 
 class Program
 {
@@ -15,7 +15,7 @@ class Program
 
         TestExample1(service);
         TestExample2(service);
-        InteractiveSearch(service);
+        // InteractiveSearch(service);
     }
 
     static void TestExample1(SuggestionService service)
@@ -98,10 +98,10 @@ class Program
 
         while (true)
         {
-            Console.Write("Entrez un terme (ou 'exit' pour quitter) : ");
+            Console.Write("Entrez un terme (ou 'q' pour quitter) : ");
             string input = Console.ReadLine();
 
-            if (input?.Equals("exit", StringComparison.OrdinalIgnoreCase) ?? false)
+            if (input?.Equals("q", StringComparison.OrdinalIgnoreCase) ?? false)
             {
                 Console.WriteLine("Fermeture de l'application.");
                 break;

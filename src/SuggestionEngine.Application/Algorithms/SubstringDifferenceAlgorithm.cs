@@ -1,4 +1,4 @@
-namespace SuggestionEngine.Infrastructure.Algorithms;
+namespace SuggestionEngine.Application.Algorithms;
 
 using SuggestionEngine.Core.Interfaces;
 
