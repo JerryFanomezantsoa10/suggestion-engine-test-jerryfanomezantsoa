@@ -1,0 +1,27 @@
+## Folders
+.vs/
+.vscode/
+bin/
+obj/
+packages/
+.idea/
+.DS_Store
+
+## Files
+*.user
+*.suo
+*.VisualState.xml
+*.opencover.xml
+*.coverage
+*.coveragexml
+*.trx
+
+## Build results
+*.dll
+*.exe
+*.pdb
+*.nupkg
+
+## IDE
+.vscode/
+*.code-workspace

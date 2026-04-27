@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SuggestionEngine.Core\SuggestionEngine.Core.csproj" />
+    <ProjectReference Include="..\SuggestionEngine.Infrastructure\SuggestionEngine.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
